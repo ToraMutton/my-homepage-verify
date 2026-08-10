@@ -13,4 +13,22 @@ import Layout from "../layouts/Layout.astro";
             <strong>〇〇</strong> — 授業で作った〇〇です
         </li>
     </ul>
+
+    <h2>デモ動画</h2>
+    <div class="video-wrapper">
+        <iframe
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="デモ動画"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+    </div>
 </Layout>
+
+<style>
+    .video-wrapper iframe {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 8px;
+        border: none;
+    }
+</style>
